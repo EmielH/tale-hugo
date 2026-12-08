@@ -1,3 +1,5 @@
+@use 'variables' as *;
+
 .catalogue {
   &-item {
     border-bottom: 1px solid var(--grey-2);

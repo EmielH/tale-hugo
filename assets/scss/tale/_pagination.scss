@@ -1,3 +1,5 @@
+@use 'variables' as *;
+
 .pagination {
   border-top: .5px solid var(--grey-2);
   font-family: $serif-secondary;
